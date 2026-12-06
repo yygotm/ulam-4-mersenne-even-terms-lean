@@ -30,7 +30,7 @@ Suppose $m>B$ were the first extra even term. Lemma 1 puts all four members of $
 
 **Lemma 2 (four zeros).** Among the five odd numbers $n-2k$ with $k\in D$, four absent terms force the fifth to be absent. If all inputs are zero, the output is zero. If exactly one input is one, the output must be one. These two observations exclude every configuration with exactly one present term among the five. [`forceZero`](../formalization/General.lean)
 
-**Lemma 3 (no gap).** There cannot be $d$ consecutive absent odd indices whose largest odd value is below $m$. If a zero run starts at $t>0$, take the output index $t+d-1$. Its lag-$d$ predecessor has index $t-1$. The smaller positive lags satisfy $2<v+2<2v+2\le d-1$, so each of their input indices lies between $t$ and $t+d-1$, as does the output. Its odd output is at least $2d+1$, so Lemma 2 applies. The run shifts one step to the left. Eventually the run starting at 0 would contain the seed index $\lfloor v/2\rfloor<d$, a contradiction. [`noGap`](../formalization/General.lean)
+**Lemma 3 (no gap).** There cannot be $d$ consecutive absent odd indices whose largest odd value is below $m$. If a zero run starts at $t>0$, take the output index $t+d-1$. Its predecessor at lag $d$ has index $t-1$. The smaller positive lags satisfy $2<v+2<2v+2\le d-1$, so each of their input indices lies between $t$ and $t+d-1$, as does the output. Its odd output is at least $2d+1$, so Lemma 2 applies. The run shifts one step to the left. Eventually the run starting at 0 would contain the seed index $\lfloor v/2\rfloor<d$, a contradiction. [`noGap`](../formalization/General.lean)
 
 ## 4. Reflected intervals
 
