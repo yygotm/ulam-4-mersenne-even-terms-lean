@@ -1,0 +1,7 @@
+name = "ulamCases"
+version = "1.0.0"
+defaultTargets = ["UlamCases"]
+[[lean_lib]]
+name = "UlamCases"
+precompileModules = true
+roots = ["Base", "Finite", "Blocks", "General", "Case15", "Case31", "Case63", "Case127", "Case255", "Case511", "UlamCases"]
